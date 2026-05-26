@@ -1,0 +1,13 @@
+{
+  "name": "iteam-investments-premium",
+  "version": "2.0.0",
+  "description": "Proposta premium para iTeam Investments - design OXY style",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve -s ."
+  },
+  "keywords": ["iteam", "premium", "dark-theme", "trafego-pago"],
+  "author": "2STEP MÍDIA",
+  "license": "MIT"
+}
